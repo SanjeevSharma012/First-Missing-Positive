@@ -87,3 +87,11 @@ The smallest missing positive integer must lie within the range:
 1 → n + 1
 
 Where n is the array length.
+
+👨‍💻 Author
+
+Sanjeev Sharma
+
+Engineering Student
+
+Aspiring Full Stack Developer
